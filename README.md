@@ -19,6 +19,7 @@ Open **http://localhost:8000**. No package installation or build step is require
 ## Explore
 
 - **Database:** search items and filter by category.
+- **Food & medicine:** compare effects using icons, filter by name or type, and browse water-container stats.
 - **Crafting:** find recipes, ingredients, stations and compatible tool parts.
 - **Creatures:** browse stats, resistances and available game portraits.
 - **Plants & harvesting:** browse 50 flora sources, compare variant yields, tools, health and configured respawn timers. Mineral and other resource sources are also included, covering 120 definitions in 60 groups.
