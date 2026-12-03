@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Explore the Blind Descent field guide: items, equipment, recipes, creatures, locations, quests and survival mechanics.">
+  <title>Blind Descent Wiki — Field Guide</title>
+  <link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="atlas.css">
+  <script src="data.js" defer></script><script src="atlas-data.js" defer></script><script src="atlas.js" defer></script><script src="subject-media.js" defer></script><script src="app.js?v=8" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="wiki-shell"><div class="shell-interior">
+    <aside class="sidebar" id="sidebar">
+      <a href="#home" class="expedition-brand" aria-label="Blind Descent Wiki home">
+        <svg viewBox="0 0 64 86" aria-hidden="true"><path d="M32 3 17 51 30 43 32 3ZM34 3 35 43 48 51 34 3ZM16 56 5 77 29 50 16 56ZM49 56 59 77 36 50 49 56ZM32 49 23 69 32 64 42 69 32 49Z" fill="currentColor"/></svg>
+        <span>FIELD GUIDE</span>
+      </a>
+      <nav aria-label="Wiki sections">
+        <a class="nav-home" href="#home">HOME</a>
+        <details open><summary>DATABASE</summary><a href="#database">All items <small>238</small></a><a href="#article/Equipment/Index">Equipment</a><a href="#article/Items/Consumables">Food & medicine</a><a href="#article/Items/Statuses">Item statuses</a><a href="#article/Creatures/Index">Creatures</a><a href="#article/Items/Harvesting">Resources & loot</a></details>
+        <details open><summary>ATLAS</summary><a href="#atlas">Interactive map</a><a href="#article/World/Index">World & locations</a><a href="#article/Creatures/Encounters">Creature encounters</a></details>
+        <details open><summary>CRAFTING</summary><a href="#crafting">Recipe finder</a><a href="#handcrafting">Handcrafting & tools</a><a href="#article/Building/Index">Buildings</a><a href="#article/Power/Index">Power</a><a href="#article/Building/Support">Building support</a><a href="#article/Equipment/Upgrades">Upgrades & tiers</a></details>
+        <details open><summary>FIELD GUIDES</summary><a href="#article/Gameplay/Index">Survival & combat</a><a href="#article/Gameplay/AbilityParameters">Abilities</a><a href="#article/Progression/Index">Mutations</a><a href="#article/Quests/Index">Quests</a><a href="#article/Progression/Achievements">Achievements</a><a href="#article/Progression/Codex">Codex</a><a href="#article/Gameplay/Controls">Controls</a><a href="#article/Gameplay/Storage">Storage & water</a></details>
+      </nav>
+      <div class="sidebar-footer"><span class="signal-bars" aria-hidden="true">▂▄▆█</span><span>BLIND DESCENT<br><strong>FIELD GUIDE</strong></span></div>
+    </aside>
+    <div class="workspace">
+      <header class="masthead">
+        <div class="top-tools"><button class="menu-toggle" aria-controls="sidebar" aria-expanded="false">SECTIONS</button><button id="open-search" class="search-trigger"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>Search the Wiki <kbd>⌘ / Ctrl K</kbd></button></div>
+        <a href="#home" class="site-title"><span class="title-kicker">AN UNOFFICIAL FIELD GUIDE</span><strong>BLIND DESCENT <span>WIKI</span></strong></a>
+      </header>
+      <nav class="top-nav" aria-label="Main navigation"><a href="#home" data-section="home">HOME</a><a href="#database" data-section="database">DATABASE</a><a href="#atlas" data-section="atlas">ATLAS</a><a href="#crafting" data-section="crafting">CRAFTING</a><a href="#article/Gameplay/Index" data-section="guides">GUIDES</a></nav>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span>BLIND DESCENT WIKI <b>//</b> COMMUNITY WIKI</span><a href="#about">About the Wiki</a><span>UNOFFICIAL COMMUNITY GUIDE</span></footer>
+    </div>
+  </div></div>
+  <dialog id="search-dialog" aria-labelledby="search-title"><div class="search-heading"><h2 id="search-title">SEARCH THE WIKI</h2><button class="icon-button close-search" aria-label="Close search">×</button></div><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="global-search" placeholder="Items, recipes, creatures, locations…" autocomplete="off"></label><div id="search-results"></div><p class="search-help">Search titles and item names · Esc to close</p></dialog>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
