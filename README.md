@@ -1,8 +1,8 @@
-# Blind Descent Wiki
+# BlindDecentWiki
 
 A community field guide to **Blind Descent**: items, equipment, creatures, crafting, buildings, power, survival, quests and an interactive map.
 
-[Read the Wiki](https://urakkaamyx.github.io/blind-descent-wiki/)
+[Read the Wiki](https://urakkaamyx.github.io/BlindDecentWiki/)
 
 This release includes 94 guide pages, 238 item entries, 66 fixed recipes, tool assembly, 41 creature entries, 29 quests and 107 map locations. It covers Steam game build **27094924**. Some entries and images are still incomplete. Quest pages and the map contain spoilers.
 
